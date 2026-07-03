@@ -1,0 +1,10 @@
+.DS_Store
+node_modules/
+
+# Workspace output — holds personal data, never commit
+inputs/
+scraped/
+scored/
+drafts/
+runs/
+ranked.csv
